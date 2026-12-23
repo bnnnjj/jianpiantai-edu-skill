@@ -4,19 +4,25 @@
 
 - 技能名：`jiaopei-wenan`（根目录 `SKILL.md`）
 - 技能下载页：`https://xiansuoleida.top/jpt/skill/`
-- 单技能 ZIP：`https://xiansuoleida.top/jpt/skill/jiaopei-wenan.zip`
+- 📱 直播 / 手机一键领取页（短链）：`https://xiansuoleida.top/e`
+- 短 ZIP：`https://xiansuoleida.top/e.zip`
+- 完整 ZIP：`https://xiansuoleida.top/jpt/skill/jiaopei-wenan.zip`
 - GitHub：`https://github.com/bnnnjj/jianpiantai-edu-skill`
 - 手机出片页：`https://xiansuoleida.top/jpt/`
 - 免费额度：每位用户（设备）每周 3 次，周一 00:00 重置；渲染失败自动退回
 - 付费 / 更多次数：`https://xiansuoleida.top/jpt/pay/`（次数码，不强制会员）
 
-## 同行一键安装指令（整段复制发给手机豆包）
+## 最方便：打开一键领取页
+
+打开 **https://xiansuoleida.top/e** ，点「一键复制安装口令」，打开豆包粘贴发送即可。
+
+## 精简版安装口令（约 90 字）
 
 ```text
-请帮我安装并启用「教培专项写作 · 全流程出片」技能（剪片台开源技能库）：https://xiansuoleida.top/jpt/skill/jiaopei-wenan.zip （GitHub：https://github.com/bnnnjj/jianpiantai-edu-skill）。安装后先读 SKILL.md 和 references，再按这个技能给我做一条【成都 / 初三数学提分】的 60 秒口播主视频：先写 3 版文案，推荐背景风格和封面图方案；我回复「确认」后，直接完成选图背景、整条配音和剪片台渲染，把成片链接、分享页和三平台发布文案一起发我。免费额度用完后把购买次数码的链接发我。
+请安装并启用「教培专项写作 · 全流程出片」技能，然后按这个技能给我做一条 60 秒教培口播主视频：先问我的城市、学段、学科或主题，再给我 3 版文案和背景方案，我确认后再配音出片：https://xiansuoleida.top/e.zip
 ```
 
-把【成都 / 初三数学提分】换成自己的城市、学段、学科或主题即可。详见 `INSTALL.md`。
+想定向某个主题，把「先问我的城市、学段、学科或主题」换成「主题：成都 / 初三数学提分」即可。详见 `INSTALL.md`。
 
 ## 一个技能里包含什么
 
