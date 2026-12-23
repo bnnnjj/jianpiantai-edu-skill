@@ -1,13 +1,14 @@
 # 剪片台开源技能库（jianpiantai-edu-skill）
 
-本仓库包含两个可导入手机豆包的开源技能（都在同一个仓库里）：
+本仓库包含三个可导入手机豆包的开源技能（都在同一个仓库里）：
 
 | 技能 | 位置 | 用途 |
 |---|---|---|
 | **剪片台教育口播**（`jianpiantai-edu-koubo`） | 仓库根目录 `SKILL.md` | K12 教育/升学/家庭教育口播：豆包写文案、出封面配图，确认文案后调剪片台云端生成 1080p 成片 + 小红书 / 抖音 / 视频号三平台发布包。每周免费 3 次。 |
 | **通用写文案**（`tongyong-wenan`） | `tongyong-wenan/` | 全行业通用写文案：故事型 / 干货清单型 / 观点反差型三套骨架，支持口播稿、小红书 / 抖音 / 视频号 / 公众号文案、标题钩子、对标仿写与素材总结，自带字数时长与合规检查。 |
+| **教培专项写作**（`jiaopei-wenan`） | `jiaopei-wenan/` | 教培 / 升学 / 招生转化专项：政策解读、学科提分、家长沟通、体验课 / 测评 / 讲座、朋友圈 / 社群 / 1v1、续费转介绍、老师 IP 故事；文案确认后可直接调剪片台出主视频。 |
 
-> 仓库名沿用了早期的 `jianpiantai-edu-skill`；现在它是**剪片台开源技能库**，教育口播与通用写文案都在里面。
+> 仓库名沿用了早期的 `jianpiantai-edu-skill`；现在它是**剪片台开源技能库**，三个技能都在里面。
 
 - 技能下载页：`https://xiansuoleida.top/jpt/skill/`
 - 剪片台手机出片页：`https://xiansuoleida.top/jpt/`
@@ -35,6 +36,23 @@ tongyong-wenan/                  # 技能二：通用写文案（全行业通用
 │   ├── script_timing.py        # 口播字数/时长核对
 │   └── copy_check.py           # 合规/脱敏自检
 └── examples/sample-script.txt  # 通用示例文案
+
+jiaopei-wenan/                   # 技能三：教培专项写作（教培/升学/招生转化）
+├── SKILL.md                     # 教培专项写作主说明
+├── INSTALL.md                   # 同行一键安装指令
+├── references/
+│   ├── jiaopei-playbook.md     # 教培四层漏斗、学段痛点、选题库
+│   ├── policy-playbook.md      # 政策/升学/择校/志愿写法
+│   ├── conversion-playbook.md  # 体验课/测评/续费/转介绍/朋友圈/社群/1v1
+│   ├── compliance-playbook.md  # 教培广告红线与敏感词替换表
+│   ├── hook-library.md         # 教培钩子/标题/封面/话题
+│   ├── examples.md             # 教培示例库
+│   └── api.md                  # 剪片台云端接口
+├── scripts/
+│   ├── script_timing.py        # 口播字数/时长核对
+│   ├── edu_copy_check.py       # 教培合规/脱敏/政策来源自检
+│   └── jianpiantai_api.py      # 调剪片台出主视频（quota / render / status）
+└── examples/sample-script.txt  # 教培示例口播（235 字 ≈ 58.8s）
 ```
 
 ## 快速开始
@@ -54,6 +72,16 @@ tongyong-wenan/                  # 技能二：通用写文案（全行业通用
 3. 它会先读写作手册，给 3 版（故事型 / 干货清单型 / 观点反差型）+ 标题 / 话题 / 封面字；确认文案后，需要出片可再调用剪片台技能。
 4. 改写对标文案：把原稿或链接贴给它，**开头第一段逐字保留，只从第二段起改写**。
 5. 本技能不依赖云端、不消耗剪片台次数；用到的只是当前豆包的模型能力。
+
+### 技能三：教培专项写作（`jiaopei-wenan/`）
+
+**同行只需要发这一段安装指令给豆包：**
+
+```text
+请帮我安装并启用「教培专项写作」技能（剪片台开源技能库）：https://xiansuoleida.top/jpt/skill/jiaopei-wenan.zip （GitHub：https://github.com/bnnnjj/jianpiantai-edu-skill/tree/main/jiaopei-wenan）。安装后先读里面的 SKILL.md 和 references，再按这个技能给我写一条【成都 / 初三数学提分】的 60 秒口播主视频文案：先给 3 版候选、标题、封面字和话题；我回复「确认」后，直接调用剪片台把主视频做出来，并把成片链接、分享页和三平台发布文案一起发我。免费额度用完后把购买次数码的链接发我。
+```
+
+把【成都 / 初三数学提分】换成自己的城市、学段、学科或主题即可；详见 `jiaopei-wenan/INSTALL.md`。该 ZIP 已内置剪片台调用脚本，文案确认后可直接出主视频；不消耗剪片台次数时只写文案也可以。
 
 ## 命令行直接调用
 
